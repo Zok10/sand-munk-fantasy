@@ -2,7 +2,12 @@ name: Sync ESPN and publish
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 * * * *'
+    # UTC: frequent snapshots Thursday through Monday (including overnight US games).
+    - cron: '7,22,37,52 * * * 0,1,4,5,6'
+    - cron: '7,22,37,52 0-8 * * 2'
+    - cron: '17 9-23 * * 2'
+    - cron: '17 * * * 3'
+    - cron: '11 17 * * *'
 permissions:
   contents: write
   pages: write
@@ -18,18 +23,28 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check seasonal schedule
+        id: season
+        run: |
+          if [[ "${{ github.event_name }}" == "schedule" && "$(date -u +%m)" =~ ^(03|04|05|06|07)$ && "${{ github.event.schedule }}" != "11 17 * * *" ]]; then echo "skip=true" >> "$GITHUB_OUTPUT"; fi
+          if [[ "${{ github.event_name }}" == "schedule" && ! "$(date -u +%m)" =~ ^(03|04|05|06|07)$ && "${{ github.event.schedule }}" == "11 17 * * *" ]]; then echo "skip=true" >> "$GITHUB_OUTPUT"; fi
       - run: python sync.py
+        if: steps.season.outputs.skip != 'true'
         env:
           ESPN_SWID: ${{ secrets.ESPN_SWID }}
           ESPN_S2: ${{ secrets.ESPN_S2 }}
-      - run: |
+      - if: steps.season.outputs.skip != 'true'
+        run: |
           git config user.name league-sync
           git config user.email league-sync@users.noreply.github.com
           git add site/data.json
           git diff --cached --quiet || git commit -m 'Update league archive'
           git push
       - uses: actions/configure-pages@v5
+        if: steps.season.outputs.skip != 'true'
       - uses: actions/upload-pages-artifact@v3
+        if: steps.season.outputs.skip != 'true'
         with:
           path: site
       - uses: actions/deploy-pages@v4
+        if: steps.season.outputs.skip != 'true'

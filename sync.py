@@ -8,14 +8,18 @@ def normalize(d,y,year):
         owners=t.get('owners') or []; r=t.get('record',{}).get('overall',{})
         teams.append(dict(id=t['id'],manager=identity(owners[0] if owners else f'{y}-{t["id"]}'),name=t.get('name') or ' '.join([t.get('location',''),t.get('nickname','')]).strip() or str(t['id']),rank=t.get('rankCalculatedFinal'),seed=t.get('playoffSeed'),wins=r.get('wins'),losses=r.get('losses'),ties=r.get('ties',0),points=r.get('pointsFor'),ownerKnown=bool(owners),multipleOwners=len(owners)>1))
     games=[]
+    current=status.get("currentMatchupPeriod")
+    if not isinstance(current,int):
+        current=None
     for g in d['schedule']:
         a,b=g.get('home'),g.get('away'); w=g.get('matchupPeriodId'); winner=g.get('winner'); stage=g.get('playoffTierType')
         if not a or not b: continue
         complete=winner in ('HOME','AWAY','TIE') and a.get('totalPoints') is not None and b.get('totalPoints') is not None
         regular=(w<=cutoff) if isinstance(cutoff,int) and isinstance(w,int) else (True if stage=='NONE' else False if stage in ('WINNERS_BRACKET','LOSERS_BRACKET','WINNERS_CONSOLATION_LADDER','LOSERS_CONSOLATION_LADDER') else None)
-        games.append(dict(week=w,home=a['teamId'],away=b['teamId'],hp=a.get('totalPoints') if complete else None,ap=b.get('totalPoints') if complete else None,winner=winner if complete else None,stage=stage,regular=regular))
+        live=(y==year and not complete and current is not None and w==current)
+        games.append(dict(liveHp=a.get("totalPoints") if live else None,liveAp=b.get("totalPoints") if live else None,week=w,home=a['teamId'],away=b['teamId'],hp=a.get('totalPoints') if complete else None,ap=b.get('totalPoints') if complete else None,winner=winner if complete else None,stage=stage,regular=regular))
     final=y<year or (status.get('isActive') is False and bool(status.get('finalScoringPeriod')) and (status.get('latestScoringPeriod') or 0)>=status['finalScoringPeriod'] and all(g['winner'] for g in games))
-    return dict(teams=teams,games=games,final=final,cutoff=cutoff,playoffTeams=settings.get('playoffTeamCount'))
+    return dict(currentMatchupPeriod=current,teams=teams,games=games,final=final,cutoff=cutoff,playoffTeams=settings.get('playoffTeamCount'))
 def main():
     year=datetime.date.today().year-(datetime.date.today().month<3); seasons={}
     for y in range(2023,year+1):
