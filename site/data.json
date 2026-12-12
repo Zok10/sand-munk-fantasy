@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T12:50:20.290681+00:00",
+  "updated": "2026-12-12T12:56:54.345543+00:00",
   "seasons": {
     "2023": {
       "currentMatchupPeriod": 16,
@@ -4119,8 +4119,8 @@
           "regular": true
         },
         {
-          "liveHp": 0.0,
-          "liveAp": 0.0,
+          "liveHp": 6.0,
+          "liveAp": 7.5,
           "week": 14,
           "home": 11,
           "away": 6,
@@ -4132,7 +4132,7 @@
         },
         {
           "liveHp": 0.0,
-          "liveAp": 0.0,
+          "liveAp": 11.0,
           "week": 14,
           "home": 1,
           "away": 3,
@@ -4144,7 +4144,7 @@
         },
         {
           "liveHp": 0.0,
-          "liveAp": 0.0,
+          "liveAp": 7.3,
           "week": 14,
           "home": 2,
           "away": 10,
@@ -4155,7 +4155,7 @@
           "regular": true
         },
         {
-          "liveHp": 0.0,
+          "liveHp": 28.3,
           "liveAp": 0.0,
           "week": 14,
           "home": 4,
