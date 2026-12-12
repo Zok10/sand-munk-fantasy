@@ -3,8 +3,8 @@ on:
   workflow_dispatch:
   schedule:
     # UTC: frequent snapshots Thursday through Monday (including overnight US games).
-    - cron: '7,22,37,52 * * * 0,1,4,5,6'
-    - cron: '7,22,37,52 0-8 * * 2'
+    - cron: '2-57/5 * * * 0,1,4,5,6'
+    - cron: '2-57/5 0-8 * * 2'
     - cron: '17 9-23 * * 2'
     - cron: '17 * * * 3'
     - cron: '11 17 * * *'
