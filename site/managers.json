@@ -1,1 +1,39 @@
-{"names":{},"ownership":{},"champions":{}}
+{
+  "names": {
+    "zoran-kateli": "Zoran Kateli",
+    "ethan-gentry": "Ethan Gentry",
+    "krishna-sadheora": "Krishna Sadheora",
+    "nathan-keeler": "Nathan Keeler",
+    "michael-hart": "Michael Hart",
+    "zane-kateli": "Zane Kateli",
+    "ashley-gentry": "Ashley Gentry",
+    "bruno-mendez": "Bruno Mendez",
+    "chase-cichon": "Chase Cichon",
+    "jacob-castillo": "Jacob Castillo",
+    "eleazar-florez": "Eleazar Florez",
+    "cody-pijuan": "Cody Pijuan",
+    "caleb-smith": "Caleb Smith",
+    "john-colca": "John Colca",
+    "sahan-hayer": "Sahan Hayer"
+  },
+  "teamAliases": {
+    "kokbangers": "zoran-kateli",
+    "the ayatolla annihilators": "ethan-gentry",
+    "krishana": "krishna-sadheora",
+    "titmilkchugger": "nathan-keeler",
+    "supplyingcoffins": "michael-hart",
+    "my nigxers": "zane-kateli",
+    "brockback mountain 🌈": "ashley-gentry",
+    "2026 chargers": "bruno-mendez",
+    "afghanians in paris": "chase-cichon",
+    "get porked": "jacob-castillo",
+    "the spearchuckingmonkeys": "ethan-gentry",
+    "bean machine": "eleazar-florez",
+    "wild natos": "cody-pijuan",
+    "speed demon": "caleb-smith",
+    "ricky stanicky": "john-colca",
+    "hardrraider": "sahan-hayer"
+  },
+  "ownership": {},
+  "champions": {}
+}
