@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:23:40.853652+00:00",
+  "updated": "2026-12-12T02:53:33.403348+00:00",
   "seasons": {
     "2023": {
       "teams": [
@@ -8,72 +8,104 @@
           "manager": "48535dcb4f0bd7fc",
           "name": "The spearchuckingmonkeys",
           "rank": 2,
+          "seed": 1,
           "wins": 10,
           "losses": 3,
-          "points": 1752.3200000000002
+          "ties": 0,
+          "points": 1752.3200000000002,
+          "ownerKnown": true,
+          "multipleOwners": true
         },
         {
           "id": 2,
           "manager": "5a3409e49e2c4428",
           "name": "TitMilkChugger",
           "rank": 8,
+          "seed": 7,
           "wins": 5,
           "losses": 8,
-          "points": 1514.64
+          "ties": 0,
+          "points": 1514.64,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 3,
           "manager": "e81794c06665c1f0",
           "name": "Afghanians\u00a0In Paris",
           "rank": 7,
+          "seed": 8,
           "wins": 2,
           "losses": 11,
-          "points": 1374.26
+          "ties": 0,
+          "points": 1374.26,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 4,
           "manager": "a19915c4d50d1b74",
           "name": "Wild Natos",
           "rank": 5,
+          "seed": 6,
           "wins": 6,
           "losses": 7,
-          "points": 1501.7400000000002
+          "ties": 0,
+          "points": 1501.7400000000002,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 5,
           "manager": "750d0c4d7a568c6e",
           "name": "Bean Machine",
           "rank": 4,
+          "seed": 3,
           "wins": 8,
           "losses": 5,
-          "points": 1655.92
+          "ties": 0,
+          "points": 1655.92,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 6,
           "manager": "c70dd7d628652e82",
           "name": "My NxiGGERs",
           "rank": 3,
+          "seed": 4,
           "wins": 7,
           "losses": 6,
-          "points": 1615.56
+          "ties": 0,
+          "points": 1615.56,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 7,
           "manager": "bc3ebf9f1abdfc51",
           "name": "KokBangers",
           "rank": 1,
+          "seed": 2,
           "wins": 8,
           "losses": 5,
-          "points": 1715.58
+          "ties": 0,
+          "points": 1715.58,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 8,
           "manager": "1303e42a33705c1f",
           "name": "Bush Whackers",
           "rank": 6,
+          "seed": 5,
           "wins": 6,
           "losses": 7,
-          "points": 1535.48
+          "ties": 0,
+          "points": 1535.48,
+          "ownerKnown": true,
+          "multipleOwners": false
         }
       ],
       "games": [
@@ -84,7 +116,8 @@
           "hp": 98.66,
           "ap": 129.68,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 1,
@@ -93,7 +126,8 @@
           "hp": 112.84,
           "ap": 86.84,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 1,
@@ -102,7 +136,8 @@
           "hp": 79.88,
           "ap": 120.44,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 1,
@@ -111,7 +146,8 @@
           "hp": 90.26,
           "ap": 181.7,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -120,7 +156,8 @@
           "hp": 123.48,
           "ap": 103.14,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -129,7 +166,8 @@
           "hp": 143.7,
           "ap": 123.7,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -138,7 +176,8 @@
           "hp": 134.22,
           "ap": 91.44,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -147,7 +186,8 @@
           "hp": 114.78,
           "ap": 130.82,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -156,7 +196,8 @@
           "hp": 154.54,
           "ap": 158.76,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -165,7 +206,8 @@
           "hp": 130.76,
           "ap": 121.78,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -174,7 +216,8 @@
           "hp": 146.4,
           "ap": 116.08,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -183,7 +226,8 @@
           "hp": 103.36,
           "ap": 124.64,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -192,7 +236,8 @@
           "hp": 115.5,
           "ap": 171.96,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -201,7 +246,8 @@
           "hp": 121.54,
           "ap": 107.92,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -210,7 +256,8 @@
           "hp": 129.1,
           "ap": 106.78,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -219,7 +266,8 @@
           "hp": 82.42,
           "ap": 111.48,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -228,7 +276,8 @@
           "hp": 118.24,
           "ap": 140.78,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -237,7 +286,8 @@
           "hp": 112.52,
           "ap": 104.82,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -246,7 +296,8 @@
           "hp": 88.34,
           "ap": 121.28,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -255,7 +306,8 @@
           "hp": 191.72,
           "ap": 121.56,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -264,7 +316,8 @@
           "hp": 137.3,
           "ap": 140.54,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -273,7 +326,8 @@
           "hp": 121.7,
           "ap": 97.32,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -282,7 +336,8 @@
           "hp": 115.48,
           "ap": 119.5,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -291,7 +346,8 @@
           "hp": 92.28,
           "ap": 128.96,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -300,7 +356,8 @@
           "hp": 100.18,
           "ap": 148.8,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -309,7 +366,8 @@
           "hp": 99.44,
           "ap": 124.46,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -318,7 +376,8 @@
           "hp": 121.28,
           "ap": 67.44,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -327,7 +386,8 @@
           "hp": 144.36,
           "ap": 137.4,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -336,7 +396,8 @@
           "hp": 150.56,
           "ap": 104.72,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -345,7 +406,8 @@
           "hp": 123.96,
           "ap": 184.06,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -354,7 +416,8 @@
           "hp": 155.16,
           "ap": 128.0,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -363,7 +426,8 @@
           "hp": 128.46,
           "ap": 99.08,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -372,7 +436,8 @@
           "hp": 103.72,
           "ap": 89.62,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -381,7 +446,8 @@
           "hp": 100.74,
           "ap": 125.82,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -390,7 +456,8 @@
           "hp": 145.86,
           "ap": 137.88,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -399,7 +466,8 @@
           "hp": 118.9,
           "ap": 108.98,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -408,7 +476,8 @@
           "hp": 113.38,
           "ap": 125.18,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -417,7 +486,8 @@
           "hp": 102.72,
           "ap": 82.0,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -426,7 +496,8 @@
           "hp": 95.52,
           "ap": 99.52,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -435,7 +506,8 @@
           "hp": 130.34,
           "ap": 179.16,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -444,7 +516,8 @@
           "hp": 125.0,
           "ap": 123.04,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -453,7 +526,8 @@
           "hp": 169.7,
           "ap": 93.96,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -462,7 +536,8 @@
           "hp": 134.2,
           "ap": 93.04,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -471,7 +546,8 @@
           "hp": 130.7,
           "ap": 101.76,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -480,7 +556,8 @@
           "hp": 137.8,
           "ap": 97.88,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -489,7 +566,8 @@
           "hp": 115.66,
           "ap": 179.3,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -498,7 +576,8 @@
           "hp": 113.24,
           "ap": 121.36,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -507,7 +586,8 @@
           "hp": 105.58,
           "ap": 139.88,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -516,7 +596,8 @@
           "hp": 119.46,
           "ap": 146.88,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -525,7 +606,8 @@
           "hp": 99.34,
           "ap": 158.26,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -534,7 +616,8 @@
           "hp": 92.92,
           "ap": 152.48,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -543,7 +626,8 @@
           "hp": 77.4,
           "ap": 139.02,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 14,
@@ -552,7 +636,8 @@
           "hp": 127.74,
           "ap": 126.34,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 14,
@@ -561,7 +646,8 @@
           "hp": 138.02,
           "ap": 106.5,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 14,
@@ -570,7 +656,8 @@
           "hp": 28.1,
           "ap": 126.36,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 15,
@@ -579,7 +666,8 @@
           "hp": 119.82,
           "ap": 86.26,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 15,
@@ -588,7 +676,8 @@
           "hp": 135.18,
           "ap": 88.46,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 15,
@@ -597,7 +686,8 @@
           "hp": 124.12,
           "ap": 89.86,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 15,
@@ -606,7 +696,8 @@
           "hp": 42.5,
           "ap": 71.62,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 16,
@@ -615,7 +706,8 @@
           "hp": 121.84,
           "ap": 136.16,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 16,
@@ -624,7 +716,8 @@
           "hp": 122.98,
           "ap": 161.52,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 16,
@@ -633,7 +726,8 @@
           "hp": 87.22,
           "ap": 93.9,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 16,
@@ -642,10 +736,13 @@
           "hp": 40.6,
           "ap": 81.82,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         }
       ],
-      "final": false
+      "final": true,
+      "cutoff": 13,
+      "playoffTeams": 6
     },
     "2024": {
       "teams": [
@@ -654,90 +751,130 @@
           "manager": "e9324ecfafee6b85",
           "name": "The taint grabbers",
           "rank": 1,
+          "seed": 1,
           "wins": 9,
           "losses": 5,
-          "points": 1844.2
+          "ties": 0,
+          "points": 1844.2,
+          "ownerKnown": true,
+          "multipleOwners": true
         },
         {
           "id": 2,
           "manager": "5a3409e49e2c4428",
           "name": "TitMilkChugger",
           "rank": 2,
+          "seed": 2,
           "wins": 9,
           "losses": 5,
-          "points": 1711.8500000000001
+          "ties": 0,
+          "points": 1711.8500000000001,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 3,
           "manager": "e81794c06665c1f0",
           "name": "Afghanians\u00a0In Paris",
           "rank": 9,
+          "seed": 10,
           "wins": 4,
           "losses": 10,
-          "points": 1758.9
+          "ties": 0,
+          "points": 1758.9,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 4,
           "manager": "a19915c4d50d1b74",
           "name": "Wild Natos",
           "rank": 3,
+          "seed": 4,
           "wins": 8,
           "losses": 6,
-          "points": 1759.65
+          "ties": 0,
+          "points": 1759.65,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 6,
           "manager": "c70dd7d628652e82",
           "name": "My NxiGGERs",
           "rank": 7,
+          "seed": 6,
           "wins": 7,
           "losses": 7,
-          "points": 1702.2500000000002
+          "ties": 0,
+          "points": 1702.2500000000002,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 7,
           "manager": "bc3ebf9f1abdfc51",
           "name": "KokBangers",
           "rank": 5,
+          "seed": 5,
           "wins": 7,
           "losses": 7,
-          "points": 1854.7000000000003
+          "ties": 0,
+          "points": 1854.7000000000003,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 8,
           "manager": "1303e42a33705c1f",
           "name": "Salad Taucers",
           "rank": 8,
+          "seed": 7,
           "wins": 6,
           "losses": 8,
-          "points": 1821.5000000000005
+          "ties": 0,
+          "points": 1821.5000000000005,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 9,
           "manager": "7a42e465a89a14bc",
           "name": "Speed Demon",
           "rank": 4,
+          "seed": 3,
           "wins": 8,
           "losses": 6,
-          "points": 1811.6
+          "ties": 0,
+          "points": 1811.6,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 10,
           "manager": "d9fa92690f839d1e",
           "name": "Ricky Stanicky ",
           "rank": 6,
+          "seed": 8,
           "wins": 6,
           "losses": 8,
-          "points": 1735.0000000000002
+          "ties": 0,
+          "points": 1735.0000000000002,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 11,
           "manager": "d8f66eec477124e0",
           "name": "HardRRaider",
           "rank": 10,
+          "seed": 9,
           "wins": 6,
           "losses": 8,
-          "points": 1649.2999999999997
+          "ties": 0,
+          "points": 1649.2999999999997,
+          "ownerKnown": true,
+          "multipleOwners": false
         }
       ],
       "games": [
@@ -748,7 +885,8 @@
           "hp": 138.1,
           "ap": 136.1,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 1,
@@ -757,7 +895,8 @@
           "hp": 128.95,
           "ap": 126.5,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 1,
@@ -766,7 +905,8 @@
           "hp": 147.9,
           "ap": 159.7,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 1,
@@ -775,7 +915,8 @@
           "hp": 101.45,
           "ap": 91.3,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 1,
@@ -784,7 +925,8 @@
           "hp": 109.45,
           "ap": 72.4,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -793,7 +935,8 @@
           "hp": 95.7,
           "ap": 115.2,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -802,7 +945,8 @@
           "hp": 130.5,
           "ap": 153.2,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -811,7 +955,8 @@
           "hp": 151.45,
           "ap": 149.65,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -820,7 +965,8 @@
           "hp": 131.3,
           "ap": 149.35,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -829,7 +975,8 @@
           "hp": 137.45,
           "ap": 117.35,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -838,7 +985,8 @@
           "hp": 134.65,
           "ap": 85.45,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -847,7 +995,8 @@
           "hp": 122.15,
           "ap": 127.95,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -856,7 +1005,8 @@
           "hp": 110.65,
           "ap": 117.6,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -865,7 +1015,8 @@
           "hp": 109.15,
           "ap": 104.2,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -874,7 +1025,8 @@
           "hp": 166.05,
           "ap": 139.25,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -883,7 +1035,8 @@
           "hp": 144.05,
           "ap": 103.2,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -892,7 +1045,8 @@
           "hp": 154.8,
           "ap": 92.25,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -901,7 +1055,8 @@
           "hp": 114.4,
           "ap": 96.2,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -910,7 +1065,8 @@
           "hp": 139.85,
           "ap": 132.5,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -919,7 +1075,8 @@
           "hp": 114.2,
           "ap": 145.85,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -928,7 +1085,8 @@
           "hp": 152.8,
           "ap": 120.65,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -937,7 +1095,8 @@
           "hp": 155.05,
           "ap": 146.0,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -946,7 +1105,8 @@
           "hp": 140.3,
           "ap": 133.7,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -955,7 +1115,8 @@
           "hp": 116.35,
           "ap": 105.5,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -964,7 +1125,8 @@
           "hp": 134.05,
           "ap": 78.35,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -973,7 +1135,8 @@
           "hp": 158.25,
           "ap": 112.55,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -982,7 +1145,8 @@
           "hp": 90.7,
           "ap": 120.1,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -991,7 +1155,8 @@
           "hp": 142.7,
           "ap": 116.75,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -1000,7 +1165,8 @@
           "hp": 107.7,
           "ap": 181.95,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -1009,7 +1175,8 @@
           "hp": 100.1,
           "ap": 90.05,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -1018,7 +1185,8 @@
           "hp": 85.1,
           "ap": 128.6,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -1027,7 +1195,8 @@
           "hp": 119.95,
           "ap": 122.7,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -1036,7 +1205,8 @@
           "hp": 108.75,
           "ap": 142.5,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -1045,7 +1215,8 @@
           "hp": 118.95,
           "ap": 121.05,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -1054,7 +1225,8 @@
           "hp": 91.8,
           "ap": 98.85,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -1063,7 +1235,8 @@
           "hp": 117.25,
           "ap": 161.7,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -1072,7 +1245,8 @@
           "hp": 109.5,
           "ap": 142.4,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -1081,7 +1255,8 @@
           "hp": 125.65,
           "ap": 140.05,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -1090,7 +1265,8 @@
           "hp": 132.2,
           "ap": 115.2,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -1099,7 +1275,8 @@
           "hp": 149.1,
           "ap": 125.55,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -1108,7 +1285,8 @@
           "hp": 159.95,
           "ap": 133.2,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -1117,7 +1295,8 @@
           "hp": 145.9,
           "ap": 106.3,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -1126,7 +1305,8 @@
           "hp": 117.05,
           "ap": 141.45,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -1135,7 +1315,8 @@
           "hp": 151.4,
           "ap": 122.45,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -1144,7 +1325,8 @@
           "hp": 147.65,
           "ap": 143.15,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -1153,7 +1335,8 @@
           "hp": 90.5,
           "ap": 125.5,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -1162,7 +1345,8 @@
           "hp": 95.55,
           "ap": 95.8,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -1171,7 +1355,8 @@
           "hp": 131.9,
           "ap": 121.0,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -1180,7 +1365,8 @@
           "hp": 116.4,
           "ap": 132.6,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -1189,7 +1375,8 @@
           "hp": 153.6,
           "ap": 127.9,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -1198,7 +1385,8 @@
           "hp": 188.65,
           "ap": 140.55,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -1207,7 +1395,8 @@
           "hp": 159.65,
           "ap": 103.45,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -1216,7 +1405,8 @@
           "hp": 122.4,
           "ap": 93.1,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -1225,7 +1415,8 @@
           "hp": 138.15,
           "ap": 161.2,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -1234,7 +1425,8 @@
           "hp": 80.2,
           "ap": 85.65,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -1243,7 +1435,8 @@
           "hp": 145.9,
           "ap": 121.15,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -1252,7 +1445,8 @@
           "hp": 128.35,
           "ap": 158.45,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -1261,7 +1455,8 @@
           "hp": 113.9,
           "ap": 102.75,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -1270,7 +1465,8 @@
           "hp": 108.05,
           "ap": 132.55,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -1279,7 +1475,8 @@
           "hp": 118.55,
           "ap": 89.15,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -1288,7 +1485,8 @@
           "hp": 114.9,
           "ap": 132.15,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -1297,7 +1495,8 @@
           "hp": 151.8,
           "ap": 154.35,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -1306,7 +1505,8 @@
           "hp": 149.0,
           "ap": 119.05,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -1315,7 +1515,8 @@
           "hp": 126.85,
           "ap": 129.05,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -1324,7 +1525,8 @@
           "hp": 131.0,
           "ap": 105.4,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 14,
@@ -1333,7 +1535,8 @@
           "hp": 175.25,
           "ap": 111.8,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 14,
@@ -1342,7 +1545,8 @@
           "hp": 122.05,
           "ap": 126.15,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 14,
@@ -1351,7 +1555,8 @@
           "hp": 140.55,
           "ap": 172.8,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 14,
@@ -1360,7 +1565,8 @@
           "hp": 98.5,
           "ap": 106.65,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 14,
@@ -1369,7 +1575,8 @@
           "hp": 129.05,
           "ap": 143.7,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 15,
@@ -1378,7 +1585,8 @@
           "hp": 135.05,
           "ap": 88.6,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 15,
@@ -1387,7 +1595,8 @@
           "hp": 144.8,
           "ap": 132.6,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 15,
@@ -1396,7 +1605,8 @@
           "hp": 159.1,
           "ap": 151.3,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 15,
@@ -1405,7 +1615,8 @@
           "hp": 162.55,
           "ap": 119.4,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 15,
@@ -1414,7 +1625,8 @@
           "hp": 85.9,
           "ap": 150.3,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 16,
@@ -1423,7 +1635,8 @@
           "hp": 168.0,
           "ap": 146.2,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 16,
@@ -1432,7 +1645,8 @@
           "hp": 143.0,
           "ap": 128.8,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 16,
@@ -1441,7 +1655,8 @@
           "hp": 146.7,
           "ap": 107.05,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 16,
@@ -1450,7 +1665,8 @@
           "hp": 109.05,
           "ap": 134.05,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 16,
@@ -1459,7 +1675,8 @@
           "hp": 101.45,
           "ap": 121.1,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 17,
@@ -1468,7 +1685,8 @@
           "hp": 182.4,
           "ap": 148.7,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 17,
@@ -1477,7 +1695,8 @@
           "hp": 112.35,
           "ap": 121.85,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 17,
@@ -1486,7 +1705,8 @@
           "hp": 160.65,
           "ap": 112.95,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 17,
@@ -1495,7 +1715,8 @@
           "hp": 70.8,
           "ap": 45.8,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 17,
@@ -1504,10 +1725,13 @@
           "hp": 115.3,
           "ap": 127.8,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         }
       ],
-      "final": false
+      "final": true,
+      "cutoff": 14,
+      "playoffTeams": 8
     },
     "2025": {
       "teams": [
@@ -1516,90 +1740,130 @@
           "manager": "e9324ecfafee6b85",
           "name": "The one time commin",
           "rank": 4,
+          "seed": 5,
           "wins": 6,
           "losses": 8,
-          "points": 1757.42
+          "ties": 0,
+          "points": 1757.42,
+          "ownerKnown": true,
+          "multipleOwners": true
         },
         {
           "id": 2,
           "manager": "5a3409e49e2c4428",
           "name": "Suicide Watch",
           "rank": 8,
+          "seed": 1,
           "wins": 11,
           "losses": 3,
-          "points": 1645.96
+          "ties": 0,
+          "points": 1645.96,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 3,
           "manager": "e81794c06665c1f0",
           "name": "Afghanians\u00a0In Paris",
           "rank": 9,
+          "seed": 9,
           "wins": 5,
           "losses": 9,
-          "points": 1433.24
+          "ties": 0,
+          "points": 1433.24,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 4,
           "manager": "a19915c4d50d1b74",
           "name": "Wild Natos",
           "rank": 5,
+          "seed": 3,
           "wins": 9,
           "losses": 5,
-          "points": 1648.06
+          "ties": 0,
+          "points": 1648.06,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 6,
           "manager": "c70dd7d628652e82",
           "name": "Exittt thataaa way",
           "rank": 7,
+          "seed": 4,
           "wins": 7,
           "losses": 7,
-          "points": 1735.4000000000003
+          "ties": 0,
+          "points": 1735.4000000000003,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 7,
           "manager": "bc3ebf9f1abdfc51",
           "name": "Champ Champ",
           "rank": 1,
+          "seed": 2,
           "wins": 10,
           "losses": 4,
-          "points": 1751.0400000000002
+          "ties": 0,
+          "points": 1751.0400000000002,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 8,
           "manager": "1303e42a33705c1f",
           "name": "Hurts So Bad",
           "rank": 3,
+          "seed": 6,
           "wins": 6,
           "losses": 8,
-          "points": 1690.8400000000001
+          "ties": 0,
+          "points": 1690.8400000000001,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 9,
           "manager": "7a42e465a89a14bc",
           "name": "Speed Demon",
           "rank": 6,
+          "seed": 7,
           "wins": 6,
           "losses": 8,
-          "points": 1597.44
+          "ties": 0,
+          "points": 1597.44,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 10,
           "manager": "d9fa92690f839d1e",
           "name": "Ricky Stanicky ",
           "rank": 2,
+          "seed": 8,
           "wins": 5,
           "losses": 9,
-          "points": 1621.0200000000004
+          "ties": 0,
+          "points": 1621.0200000000004,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 11,
           "manager": "d8f66eec477124e0",
           "name": "HardRRaider",
           "rank": 10,
+          "seed": 10,
           "wins": 5,
           "losses": 9,
-          "points": 1342.3200000000002
+          "ties": 0,
+          "points": 1342.3200000000002,
+          "ownerKnown": true,
+          "multipleOwners": false
         }
       ],
       "games": [
@@ -1610,7 +1874,8 @@
           "hp": 104.48,
           "ap": 110.72,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 1,
@@ -1619,7 +1884,8 @@
           "hp": 75.32,
           "ap": 101.96,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 1,
@@ -1628,7 +1894,8 @@
           "hp": 97.98,
           "ap": 114.62,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 1,
@@ -1637,7 +1904,8 @@
           "hp": 108.24,
           "ap": 102.42,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 1,
@@ -1646,7 +1914,8 @@
           "hp": 131.26,
           "ap": 96.82,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -1655,7 +1924,8 @@
           "hp": 93.5,
           "ap": 112.22,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -1664,7 +1934,8 @@
           "hp": 98.5,
           "ap": 107.8,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -1673,7 +1944,8 @@
           "hp": 115.24,
           "ap": 101.44,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -1682,7 +1954,8 @@
           "hp": 135.18,
           "ap": 175.44,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -1691,7 +1964,8 @@
           "hp": 126.8,
           "ap": 97.34,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -1700,7 +1974,8 @@
           "hp": 133.22,
           "ap": 91.02,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -1709,7 +1984,8 @@
           "hp": 130.52,
           "ap": 119.74,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -1718,7 +1994,8 @@
           "hp": 116.62,
           "ap": 146.12,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -1727,7 +2004,8 @@
           "hp": 122.26,
           "ap": 92.82,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -1736,7 +2014,8 @@
           "hp": 134.84,
           "ap": 77.08,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -1745,7 +2024,8 @@
           "hp": 170.38,
           "ap": 138.56,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -1754,7 +2034,8 @@
           "hp": 114.12,
           "ap": 126.72,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -1763,7 +2044,8 @@
           "hp": 96.08,
           "ap": 133.16,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -1772,7 +2054,8 @@
           "hp": 150.64,
           "ap": 128.56,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -1781,7 +2064,8 @@
           "hp": 118.7,
           "ap": 140.1,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -1790,7 +2074,8 @@
           "hp": 114.84,
           "ap": 123.74,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -1799,7 +2084,8 @@
           "hp": 148.68,
           "ap": 132.76,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -1808,7 +2094,8 @@
           "hp": 143.7,
           "ap": 125.62,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -1817,7 +2104,8 @@
           "hp": 119.12,
           "ap": 98.8,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -1826,7 +2114,8 @@
           "hp": 124.96,
           "ap": 129.22,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -1835,7 +2124,8 @@
           "hp": 135.74,
           "ap": 141.1,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -1844,7 +2134,8 @@
           "hp": 123.22,
           "ap": 92.96,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -1853,7 +2144,8 @@
           "hp": 121.12,
           "ap": 79.16,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -1862,7 +2154,8 @@
           "hp": 104.88,
           "ap": 156.74,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -1871,7 +2164,8 @@
           "hp": 126.64,
           "ap": 91.8,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -1880,7 +2174,8 @@
           "hp": 112.36,
           "ap": 88.84,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -1889,7 +2184,8 @@
           "hp": 100.16,
           "ap": 112.84,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -1898,7 +2194,8 @@
           "hp": 153.6,
           "ap": 190.34,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -1907,7 +2204,8 @@
           "hp": 100.46,
           "ap": 117.62,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -1916,7 +2214,8 @@
           "hp": 155.18,
           "ap": 146.24,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -1925,7 +2224,8 @@
           "hp": 159.42,
           "ap": 142.76,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -1934,7 +2234,8 @@
           "hp": 96.46,
           "ap": 78.98,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -1943,7 +2244,8 @@
           "hp": 104.58,
           "ap": 184.48,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -1952,7 +2254,8 @@
           "hp": 105.52,
           "ap": 109.98,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -1961,7 +2264,8 @@
           "hp": 74.58,
           "ap": 94.32,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -1970,7 +2274,8 @@
           "hp": 108.2,
           "ap": 94.52,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -1979,7 +2284,8 @@
           "hp": 115.94,
           "ap": 149.3,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -1988,7 +2294,8 @@
           "hp": 113.22,
           "ap": 113.32,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -1997,7 +2304,8 @@
           "hp": 126.66,
           "ap": 115.86,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -2006,7 +2314,8 @@
           "hp": 83.58,
           "ap": 126.28,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -2015,7 +2324,8 @@
           "hp": 108.14,
           "ap": 150.6,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -2024,7 +2334,8 @@
           "hp": 103.84,
           "ap": 124.68,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -2033,7 +2344,8 @@
           "hp": 93.6,
           "ap": 90.32,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -2042,7 +2354,8 @@
           "hp": 78.9,
           "ap": 105.1,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -2051,7 +2364,8 @@
           "hp": 194.2,
           "ap": 155.74,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -2060,7 +2374,8 @@
           "hp": 121.78,
           "ap": 116.16,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -2069,7 +2384,8 @@
           "hp": 68.02,
           "ap": 139.64,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -2078,7 +2394,8 @@
           "hp": 128.64,
           "ap": 83.42,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -2087,7 +2404,8 @@
           "hp": 74.0,
           "ap": 147.84,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -2096,7 +2414,8 @@
           "hp": 88.4,
           "ap": 102.92,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -2105,7 +2424,8 @@
           "hp": 143.68,
           "ap": 145.46,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -2114,7 +2434,8 @@
           "hp": 122.26,
           "ap": 101.92,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -2123,7 +2444,8 @@
           "hp": 147.44,
           "ap": 132.16,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -2132,7 +2454,8 @@
           "hp": 93.42,
           "ap": 121.58,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -2141,7 +2464,8 @@
           "hp": 49.9,
           "ap": 166.66,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -2150,7 +2474,8 @@
           "hp": 77.1,
           "ap": 102.54,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -2159,7 +2484,8 @@
           "hp": 144.08,
           "ap": 110.04,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -2168,7 +2494,8 @@
           "hp": 132.72,
           "ap": 123.04,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -2177,7 +2504,8 @@
           "hp": 76.66,
           "ap": 69.84,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -2186,7 +2514,8 @@
           "hp": 108.64,
           "ap": 102.4,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 14,
@@ -2195,7 +2524,8 @@
           "hp": 89.44,
           "ap": 139.04,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 14,
@@ -2204,7 +2534,8 @@
           "hp": 42.38,
           "ap": 128.16,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 14,
@@ -2213,7 +2544,8 @@
           "hp": 110.7,
           "ap": 46.7,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 14,
@@ -2222,7 +2554,8 @@
           "hp": 94.2,
           "ap": 82.62,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 14,
@@ -2231,7 +2564,8 @@
           "hp": 133.94,
           "ap": 109.14,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 15,
@@ -2240,7 +2574,8 @@
           "hp": 97.2,
           "ap": 101.54,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 15,
@@ -2249,7 +2584,8 @@
           "hp": 113.7,
           "ap": 128.04,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 15,
@@ -2258,7 +2594,8 @@
           "hp": 155.12,
           "ap": 159.12,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 15,
@@ -2267,7 +2604,8 @@
           "hp": 171.4,
           "ap": 131.78,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 15,
@@ -2276,7 +2614,8 @@
           "hp": 99.3,
           "ap": 99.38,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 16,
@@ -2285,7 +2624,8 @@
           "hp": 117.0,
           "ap": 151.32,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 16,
@@ -2294,7 +2634,8 @@
           "hp": 179.2,
           "ap": 130.5,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 16,
@@ -2303,7 +2644,8 @@
           "hp": 86.88,
           "ap": 105.6,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 16,
@@ -2312,7 +2654,8 @@
           "hp": 106.5,
           "ap": 111.4,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 16,
@@ -2321,7 +2664,8 @@
           "hp": 128.46,
           "ap": 113.88,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 17,
@@ -2330,7 +2674,8 @@
           "hp": 182.84,
           "ap": 119.68,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 17,
@@ -2339,7 +2684,8 @@
           "hp": 111.42,
           "ap": 113.26,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 17,
@@ -2348,7 +2694,8 @@
           "hp": 124.68,
           "ap": 78.2,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 17,
@@ -2357,7 +2704,8 @@
           "hp": 100.36,
           "ap": 111.12,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         },
         {
           "week": 17,
@@ -2366,10 +2714,13 @@
           "hp": 100.58,
           "ap": 93.78,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": false
         }
       ],
-      "final": false
+      "final": true,
+      "cutoff": 14,
+      "playoffTeams": 8
     },
     "2026": {
       "teams": [
@@ -2378,90 +2729,130 @@
           "manager": "e9324ecfafee6b85",
           "name": "The Ayatolla annihilators",
           "rank": 0,
+          "seed": 6,
           "wins": 6,
           "losses": 7,
-          "points": 1601.7999999999997
+          "ties": 0,
+          "points": 1601.7999999999997,
+          "ownerKnown": true,
+          "multipleOwners": true
         },
         {
           "id": 2,
           "manager": "5a3409e49e2c4428",
           "name": "TITMILKCHUGGER",
           "rank": 0,
+          "seed": 7,
           "wins": 5,
           "losses": 8,
-          "points": 1505.4999999999995
+          "ties": 0,
+          "points": 1505.4999999999995,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 3,
           "manager": "e81794c06665c1f0",
           "name": "Afghanians\u00a0In Paris",
           "rank": 0,
+          "seed": 9,
           "wins": 4,
           "losses": 9,
-          "points": 1391.1
+          "ties": 0,
+          "points": 1391.1,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 4,
           "manager": "eac7387955ab1491",
           "name": "Krishana",
           "rank": 0,
+          "seed": 2,
           "wins": 10,
           "losses": 3,
-          "points": 1635.55
+          "ties": 0,
+          "points": 1635.55,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 6,
           "manager": "c70dd7d628652e82",
           "name": "My Nigxers",
           "rank": 0,
+          "seed": 5,
           "wins": 7,
           "losses": 6,
-          "points": 1642.6
+          "ties": 0,
+          "points": 1642.6,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 7,
           "manager": "bc3ebf9f1abdfc51",
           "name": "KokBangers",
           "rank": 0,
+          "seed": 1,
           "wins": 11,
           "losses": 2,
-          "points": 2034.1499999999996
+          "ties": 0,
+          "points": 2034.1499999999996,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 8,
           "manager": "1303e42a33705c1f",
           "name": "BrockBack Mountain \ud83c\udf08",
           "rank": 0,
+          "seed": 3,
           "wins": 8,
           "losses": 5,
-          "points": 1694.6499999999996
+          "ties": 0,
+          "points": 1694.6499999999996,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 9,
           "manager": "e403372a3b73fefc",
           "name": "2026 chargers",
           "rank": 0,
+          "seed": 8,
           "wins": 4,
           "losses": 9,
-          "points": 1400.75
+          "ties": 0,
+          "points": 1400.75,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 10,
           "manager": "e2890b1a0964b65f",
           "name": "Get Porked",
           "rank": 0,
+          "seed": 10,
           "wins": 3,
           "losses": 10,
-          "points": 1461.5000000000002
+          "ties": 0,
+          "points": 1461.5000000000002,
+          "ownerKnown": true,
+          "multipleOwners": false
         },
         {
           "id": 11,
           "manager": "1c622d83976bab65",
           "name": "SupplyingCoffins",
           "rank": 0,
+          "seed": 4,
           "wins": 7,
           "losses": 6,
-          "points": 1646.35
+          "ties": 0,
+          "points": 1646.35,
+          "ownerKnown": true,
+          "multipleOwners": false
         }
       ],
       "games": [
@@ -2472,7 +2863,8 @@
           "hp": 92.25,
           "ap": 169.1,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 1,
@@ -2481,7 +2873,8 @@
           "hp": 101.8,
           "ap": 118.05,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 1,
@@ -2490,7 +2883,8 @@
           "hp": 122.55,
           "ap": 186.2,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 1,
@@ -2499,7 +2893,8 @@
           "hp": 144.05,
           "ap": 110.35,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 1,
@@ -2508,7 +2903,8 @@
           "hp": 145.3,
           "ap": 156.8,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -2517,7 +2913,8 @@
           "hp": 145.2,
           "ap": 126.45,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -2526,7 +2923,8 @@
           "hp": 105.1,
           "ap": 146.2,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -2535,7 +2933,8 @@
           "hp": 128.05,
           "ap": 74.3,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -2544,7 +2943,8 @@
           "hp": 104.0,
           "ap": 113.8,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 2,
@@ -2553,7 +2953,8 @@
           "hp": 124.75,
           "ap": 142.7,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -2562,7 +2963,8 @@
           "hp": 129.3,
           "ap": 80.7,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -2571,7 +2973,8 @@
           "hp": 117.5,
           "ap": 115.35,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -2580,7 +2983,8 @@
           "hp": 138.35,
           "ap": 131.8,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -2589,7 +2993,8 @@
           "hp": 96.15,
           "ap": 150.8,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 3,
@@ -2598,7 +3003,8 @@
           "hp": 134.15,
           "ap": 125.35,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -2607,7 +3013,8 @@
           "hp": 92.15,
           "ap": 123.9,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -2616,7 +3023,8 @@
           "hp": 112.25,
           "ap": 202.0,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -2625,7 +3033,8 @@
           "hp": 97.1,
           "ap": 140.05,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -2634,7 +3043,8 @@
           "hp": 124.05,
           "ap": 117.3,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 4,
@@ -2643,7 +3053,8 @@
           "hp": 114.55,
           "ap": 159.05,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -2652,7 +3063,8 @@
           "hp": 168.15,
           "ap": 104.6,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -2661,7 +3073,8 @@
           "hp": 75.15,
           "ap": 169.9,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -2670,7 +3083,8 @@
           "hp": 160.8,
           "ap": 114.35,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -2679,7 +3093,8 @@
           "hp": 98.5,
           "ap": 187.85,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 5,
@@ -2688,7 +3103,8 @@
           "hp": 107.95,
           "ap": 189.5,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -2697,7 +3113,8 @@
           "hp": 116.05,
           "ap": 117.8,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -2706,7 +3123,8 @@
           "hp": 162.35,
           "ap": 136.8,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -2715,7 +3133,8 @@
           "hp": 78.0,
           "ap": 66.5,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -2724,7 +3143,8 @@
           "hp": 89.15,
           "ap": 152.8,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 6,
@@ -2733,7 +3153,8 @@
           "hp": 86.95,
           "ap": 96.5,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -2742,7 +3163,8 @@
           "hp": 132.2,
           "ap": 123.35,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -2751,7 +3173,8 @@
           "hp": 135.15,
           "ap": 119.75,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -2760,7 +3183,8 @@
           "hp": 94.85,
           "ap": 164.95,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -2769,7 +3193,8 @@
           "hp": 105.9,
           "ap": 81.05,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 7,
@@ -2778,7 +3203,8 @@
           "hp": 83.5,
           "ap": 113.0,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -2787,7 +3213,8 @@
           "hp": 110.05,
           "ap": 130.95,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -2796,7 +3223,8 @@
           "hp": 136.55,
           "ap": 113.05,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -2805,7 +3233,8 @@
           "hp": 81.35,
           "ap": 124.5,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -2814,7 +3243,8 @@
           "hp": 101.75,
           "ap": 135.15,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 8,
@@ -2823,7 +3253,8 @@
           "hp": 168.1,
           "ap": 126.5,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -2832,7 +3263,8 @@
           "hp": 119.45,
           "ap": 79.8,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -2841,7 +3273,8 @@
           "hp": 154.8,
           "ap": 108.1,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -2850,7 +3283,8 @@
           "hp": 121.35,
           "ap": 136.25,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -2859,7 +3293,8 @@
           "hp": 111.8,
           "ap": 172.05,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 9,
@@ -2868,7 +3303,8 @@
           "hp": 135.3,
           "ap": 115.5,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -2877,7 +3313,8 @@
           "hp": 103.0,
           "ap": 118.55,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -2886,7 +3323,8 @@
           "hp": 127.5,
           "ap": 86.3,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -2895,7 +3333,8 @@
           "hp": 205.65,
           "ap": 151.35,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -2904,7 +3343,8 @@
           "hp": 100.75,
           "ap": 125.2,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 10,
@@ -2913,7 +3353,8 @@
           "hp": 117.6,
           "ap": 126.65,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -2922,7 +3363,8 @@
           "hp": 182.15,
           "ap": 96.7,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -2931,7 +3373,8 @@
           "hp": 110.4,
           "ap": 165.6,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -2940,7 +3383,8 @@
           "hp": 88.85,
           "ap": 92.15,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -2949,7 +3393,8 @@
           "hp": 118.3,
           "ap": 133.7,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 11,
@@ -2958,7 +3403,8 @@
           "hp": 110.15,
           "ap": 86.85,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -2967,7 +3413,8 @@
           "hp": 117.15,
           "ap": 176.95,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -2976,7 +3423,8 @@
           "hp": 126.0,
           "ap": 135.05,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -2985,7 +3433,8 @@
           "hp": 105.6,
           "ap": 92.35,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -2994,7 +3443,8 @@
           "hp": 125.6,
           "ap": 123.1,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 12,
@@ -3003,7 +3453,8 @@
           "hp": 123.45,
           "ap": 128.0,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -3012,7 +3463,8 @@
           "hp": 105.0,
           "ap": 123.65,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -3021,7 +3473,8 @@
           "hp": 126.1,
           "ap": 69.8,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -3030,7 +3483,8 @@
           "hp": 142.8,
           "ap": 126.4,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -3039,7 +3493,8 @@
           "hp": 119.95,
           "ap": 108.1,
           "winner": "HOME",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
         },
         {
           "week": 13,
@@ -3048,10 +3503,63 @@
           "hp": 76.35,
           "ap": 140.6,
           "winner": "AWAY",
-          "stage": "UNKNOWN"
+          "stage": null,
+          "regular": true
+        },
+        {
+          "week": 14,
+          "home": 9,
+          "away": 8,
+          "hp": null,
+          "ap": null,
+          "winner": null,
+          "stage": null,
+          "regular": true
+        },
+        {
+          "week": 14,
+          "home": 11,
+          "away": 6,
+          "hp": null,
+          "ap": null,
+          "winner": null,
+          "stage": null,
+          "regular": true
+        },
+        {
+          "week": 14,
+          "home": 1,
+          "away": 3,
+          "hp": null,
+          "ap": null,
+          "winner": null,
+          "stage": null,
+          "regular": true
+        },
+        {
+          "week": 14,
+          "home": 2,
+          "away": 10,
+          "hp": null,
+          "ap": null,
+          "winner": null,
+          "stage": null,
+          "regular": true
+        },
+        {
+          "week": 14,
+          "home": 4,
+          "away": 7,
+          "hp": null,
+          "ap": null,
+          "winner": null,
+          "stage": null,
+          "regular": true
         }
       ],
-      "final": false
+      "final": false,
+      "cutoff": 14,
+      "playoffTeams": 7
     }
   }
 }
