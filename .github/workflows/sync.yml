@@ -1,50 +1,125 @@
 name: Sync ESPN and publish
 on:
   workflow_dispatch:
+    inputs:
+      force:
+        description: 'Sync and publish now, ignoring the automatic cadence'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - '!site/data.json'
+      - 'sync.py'
+      - 'scripts/league_data.sh'
+      - '.github/workflows/sync.yml'
   schedule:
-    # UTC: frequent snapshots Thursday through Monday (including overnight US games).
-    - cron: '2-57/5 * * * 0,1,4,5,6'
-    - cron: '2-57/5 0-8 * * 2'
-    - cron: '17 9-23 * * 2'
-    - cron: '17 * * * 3'
-    - cron: '11 17 * * *'
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+    # Hourly backup if the external five-minute scheduler is unavailable.
+    - cron: '23 * * 1,8-12 *'
+    # Wednesday and Saturday backup during February–July.
+    - cron: '23 17 * 2-7 3,6'
+
 concurrency:
   group: league-sync
   cancel-in-progress: false
+
 jobs:
   sync:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      publish: ${{ steps.gate.outputs.publish }}
+      artifact_id: ${{ steps.upload.outputs.artifact_id }}
+      artifact_name: ${{ steps.artifact.outputs.name }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Check seasonal schedule
-        id: season
-        run: |
-          if [[ "${{ github.event_name }}" == "schedule" && "$(date -u +%m)" =~ ^(03|04|05|06|07)$ && "${{ github.event.schedule }}" != "11 17 * * *" ]]; then echo "skip=true" >> "$GITHUB_OUTPUT"; fi
-          if [[ "${{ github.event_name }}" == "schedule" && ! "$(date -u +%m)" =~ ^(03|04|05|06|07)$ && "${{ github.event.schedule }}" == "11 17 * * *" ]]; then echo "skip=true" >> "$GITHUB_OUTPUT"; fi
-      - run: python sync.py
-        if: steps.season.outputs.skip != 'true'
+      - name: Restore the durable league archive
+        run: bash scripts/league_data.sh restore
+      - name: Check synchronization cadence
+        id: gate
+        env:
+          FORCE: ${{ github.event_name == 'push' || inputs.force == true }}
+        run: python sync.py --gate
+      - name: Sync ESPN
+        if: steps.gate.outputs.publish == 'true'
         env:
           ESPN_SWID: ${{ secrets.ESPN_SWID }}
           ESPN_S2: ${{ secrets.ESPN_S2 }}
-      - if: steps.season.outputs.skip != 'true'
-        run: |
-          git config user.name league-sync
-          git config user.email league-sync@users.noreply.github.com
-          git add site/data.json
-          git diff --cached --quiet || git commit -m 'Update league archive'
-          git push
-      - uses: actions/configure-pages@v5
-        if: steps.season.outputs.skip != 'true'
-      - uses: actions/upload-pages-artifact@v3
-        if: steps.season.outputs.skip != 'true'
+        run: python sync.py
+      - name: Save archive on league-data (not main)
+        if: steps.gate.outputs.publish == 'true'
+        run: bash scripts/league_data.sh persist
+      - name: Configure Pages
+        if: steps.gate.outputs.publish == 'true'
+        uses: actions/configure-pages@v5
+      - name: Name this run's artifact
+        if: steps.gate.outputs.publish == 'true'
+        id: artifact
+        run: echo "name=github-pages-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
+      - name: Upload Pages artifact
+        if: steps.gate.outputs.publish == 'true'
+        id: upload
+        uses: actions/upload-pages-artifact@v4
         with:
+          name: ${{ steps.artifact.outputs.name }}
           path: site
-      - uses: actions/deploy-pages@v4
-        if: steps.season.outputs.skip != 'true'
+          retention-days: 2
+
+  deploy:
+    needs: sync
+    if: needs.sync.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
+    steps:
+      - name: Confirm uploaded artifact is visible
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_ID: ${{ needs.sync.outputs.artifact_id }}
+          ARTIFACT_NAME: ${{ needs.sync.outputs.artifact_name }}
+        run: |
+          set -euo pipefail
+          for delay in 0 5 10 15 20 30; do
+            sleep "$delay"
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" |
+              jq -e --arg id "$ARTIFACT_ID" --arg name "$ARTIFACT_NAME" 'any(.artifacts[]; (.id|tostring)==$id and .name==$name and .expired==false)' >/dev/null; then
+              echo "Artifact $ARTIFACT_ID is visible and ready."
+              exit 0
+            fi
+            echo "Artifact not visible yet; checking again."
+          done
+          echo "::error::Upload completed, but GitHub REST could not find the current artifact. Archive is safely saved on league-data."
+          exit 1
+      - name: Deploy to GitHub Pages
+        id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.sync.outputs.artifact_name }}
+          timeout: 300000
+      - name: Brief delay before one retry
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 20
+      - name: Retry Pages deployment once
+        if: steps.deployment.outcome == 'failure'
+        id: retry
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.sync.outputs.artifact_name }}
+          timeout: 300000
