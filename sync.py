@@ -204,6 +204,52 @@ def draft_player_names(y, ids):
         print(f'Optional NFL player directory unavailable for {y}; retaining IDs')
         return {}
 
+# Commissioner-confirmed 2026 in-person snake draft order.
+# Team IDs are scoped to the 2026 season, so team renames do not change draft slots.
+DRAFT_ORDER_2026 = (7, 1, 2, 8, 6, 11, 4, 3, 10, 9)
+DRAFT_ROUNDS_2026 = 16
+
+def correct_draft_2026(picks):
+    """Return corrected copies, or None if the received draft is incomplete/ambiguous."""
+    if not isinstance(picks,list) or len(picks) != len(DRAFT_ORDER_2026)*DRAFT_ROUNDS_2026:
+        return None
+    seen=set()
+    players=set()
+    corrected=[]
+    for p in picks:
+        if not isinstance(p,dict):
+            return None
+        team,r,player=p.get('teamId'),p.get('round'),p.get('playerId')
+        if team not in DRAFT_ORDER_2026 or not isinstance(r,int) or isinstance(r,bool) or not 1<=r<=DRAFT_ROUNDS_2026 or player is None or player == -1:
+            return None
+        if (r,team) in seen or player in players:
+            return None
+        seen.add((r,team))
+        players.add(player)
+        slot=DRAFT_ORDER_2026.index(team)+1
+        round_pick=slot if r%2 else len(DRAFT_ORDER_2026)+1-slot
+        overall=(r-1)*len(DRAFT_ORDER_2026)+round_pick
+        corrected.append({**p,'espnOverall':p.get('espnOverall',p.get('overall')),
+            'espnRoundPick':p.get('espnRoundPick',p.get('roundPick')),
+            'overall':overall,'roundPick':round_pick})
+    return sorted(corrected,key=lambda p:p['overall'])
+
+def apply_draft_order_overrides(seasons):
+    season=seasons.get('2026')
+    if not season or not season.get('playerData'):
+        return
+    data=season['playerData']
+    result=correct_draft_2026(data.get('draft'))
+    if result is None:
+        data.pop('draftOrderCorrection',None)
+        print('2026 draft order correction waiting for a complete draft; ESPN source retained')
+        return
+    data['draft']=result
+    data['draftOrderCorrection']={'season':2026,'type':'snake','rounds':DRAFT_ROUNDS_2026,
+        'teamIds':list(DRAFT_ORDER_2026),'source':'Commissioner-confirmed offline draft order',
+        'originalPickNumbersPreserved':True}
+    print('2026 draft order corrected: 160 picks, player and team assignments unchanged')
+
 def enrich(y,s,now,current):
     previous = s.get('playerData') or {}
     wait = 6*60 if current else 7*24*60
@@ -218,7 +264,12 @@ def enrich(y,s,now,current):
             return
         # Preserve historical names and draft picks if the API omits an optional view.
         merged={**s['playerData']}
-        if extra['draft']: merged['draft']=extra['draft']
+        if extra['draft']:
+            # A temporary partial API response must not erase the verified 2026 draft.
+            if y==2026 and correct_draft_2026(previous.get('draft')) is not None and correct_draft_2026(extra['draft']) is None:
+                print('2026 partial draft response ignored; retained complete previous draft')
+            else:
+                merged['draft']=extra['draft']
         if extra['rosters']:
             merged['rosters']={**previous.get('rosters',{}),**extra['rosters']}
             merged['rostersObservedAt']=now.isoformat()
@@ -286,6 +337,7 @@ def main(now=None):
     older=[y for y in sorted(seasons) if y!=current and age_minutes((seasons[y].get('playerData') or {}).get('attemptedAt'),now)>=7*24*60]
     if older:
         enrich(int(older[0]),seasons[older[0]],now,False)
+    apply_draft_order_overrides(seasons)
     snapshots=archive(seasons,now.isoformat(),old.get('snapshots',{}))
     result={**old,'updated':now.isoformat(),'seasons':seasons,'snapshots':snapshots,'schemaVersion':247}
     tmp=P.with_suffix('.tmp')
